@@ -1,0 +1,3 @@
+.git
+milliquad_opt/results/*_smoke_*
+milliquad_opt/**/__pycache__
